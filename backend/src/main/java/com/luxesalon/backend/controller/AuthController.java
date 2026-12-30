@@ -13,7 +13,10 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/auth")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://luxe-salon-management-system.vercel.app"
+})
 public class AuthController {
 
     private final UserRepository userRepository;
